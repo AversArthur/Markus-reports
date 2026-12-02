@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "rows": [
     {
       "date": "2025-06-04",
@@ -5370,6 +5370,16 @@
       "imp": 4003,
       "clicks": 808,
       "lpvisits": 448
+    },
+    {
+      "date": "2026-12-01",
+      "spend": 61.33,
+      "donors": 0,
+      "rec": 0,
+      "einzel": 0,
+      "imp": 3615,
+      "clicks": 218,
+      "lpvisits": 138
     }
   ]
 }
